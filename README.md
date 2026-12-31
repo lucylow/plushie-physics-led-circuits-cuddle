@@ -15,6 +15,10 @@ The project combines hands-on learning concepts with interactive simulations, vi
 
 ![](https://github.com/lucylow/plushie-physics-led-circuits/blob/main/0.png?raw=true)
 
+![](https://github.com/lucylow/plushie-physics-led-circuits-cuddle/blob/main/rewrewr.png?raw=true)
+
+![](https://github.com/lucylow/plushie-physics-led-circuits-cuddle/blob/main/gfdgdfg.png?raw=true)
+
 ---
 
 # 📚 Table of Contents
