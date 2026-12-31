@@ -1,4 +1,4 @@
-# 🧸 Plushie Physics Lab
+# 🧸 Plushie Physics Lab Cuddle Circuits
 ### An Interactive Engineering Learning Experience
 
 ![Project Status](https://img.shields.io/badge/status-completed-brightgreen)
