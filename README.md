@@ -1,4 +1,4 @@
-# 🧸 Plushie Physics Lab Cuddle Circuits
+# 🧸 Plushie Physics Lab Cuddle Circuits : Choose your lab partner
 ### An Interactive Engineering Learning Experience
 
 ![Project Status](https://img.shields.io/badge/status-completed-brightgreen)
