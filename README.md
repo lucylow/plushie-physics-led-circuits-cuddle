@@ -5,6 +5,14 @@
 [![Domain](https://img.shields.io/badge/Engineering-Electrical%20%26%20Electronics-06B6D4)](https://github.com/lucylow/plushie-physics-led-circuits-cuddle)
 [![Focus](https://img.shields.io/badge/Focus-Circuits%20%7C%20LEDs%20%7C%20Textiles-F97316)](https://github.com/lucylow/plushie-physics-led-circuits-cuddle)
 
+
+![](https://github.com/lucylow/plushie-physics-led-circuits-cuddle/blob/main/0.png?raw=true)
+
+![](https://github.com/lucylow/plushie-physics-led-circuits-cuddle/blob/main/gfdgdfg.png?raw=true)
+
+![](https://github.com/lucylow/plushie-physics-led-circuits-cuddle/blob/main/rewrewr.png?raw=true)
+
+
 **Repository:** https://github.com/lucylow/plushie-physics-led-circuits-cuddle  
 **Live experience:** https://plushie-physics-lab-cuddle.vercel.app/
 
